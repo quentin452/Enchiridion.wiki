@@ -1,1 +1,1 @@
--ignore json errors
+-ignore json errors to don't spam logs
