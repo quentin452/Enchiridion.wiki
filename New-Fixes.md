@@ -1,1 +1,1 @@
-Fix big loading time while using Gregtech 6 with this mod
+GREATLY reduce loading time while using Gregtech 6 with this mod
